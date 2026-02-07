@@ -1,0 +1,14 @@
+C:\Users\basko\OneDrive\Masaüstü\deneme\gitdenemee\gitdeneme\obj\Debug\net8.0\gitdeneme.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\basko\OneDrive\Masaüstü\deneme\gitdenemee\gitdeneme\obj\Debug\net8.0\gitdeneme.AssemblyInfoInputs.cache
+C:\Users\basko\OneDrive\Masaüstü\deneme\gitdenemee\gitdeneme\obj\Debug\net8.0\gitdeneme.AssemblyInfo.cs
+C:\Users\basko\OneDrive\Masaüstü\deneme\gitdenemee\gitdeneme\obj\Debug\net8.0\gitdeneme.csproj.CoreCompileInputs.cache
+C:\Users\basko\OneDrive\Masaüstü\deneme\gitdenemee\gitdeneme\bin\Debug\net8.0\gitdeneme.exe
+C:\Users\basko\OneDrive\Masaüstü\deneme\gitdenemee\gitdeneme\bin\Debug\net8.0\gitdeneme.deps.json
+C:\Users\basko\OneDrive\Masaüstü\deneme\gitdenemee\gitdeneme\bin\Debug\net8.0\gitdeneme.runtimeconfig.json
+C:\Users\basko\OneDrive\Masaüstü\deneme\gitdenemee\gitdeneme\bin\Debug\net8.0\gitdeneme.dll
+C:\Users\basko\OneDrive\Masaüstü\deneme\gitdenemee\gitdeneme\bin\Debug\net8.0\gitdeneme.pdb
+C:\Users\basko\OneDrive\Masaüstü\deneme\gitdenemee\gitdeneme\obj\Debug\net8.0\gitdeneme.dll
+C:\Users\basko\OneDrive\Masaüstü\deneme\gitdenemee\gitdeneme\obj\Debug\net8.0\refint\gitdeneme.dll
+C:\Users\basko\OneDrive\Masaüstü\deneme\gitdenemee\gitdeneme\obj\Debug\net8.0\gitdeneme.pdb
+C:\Users\basko\OneDrive\Masaüstü\deneme\gitdenemee\gitdeneme\obj\Debug\net8.0\gitdeneme.genruntimeconfig.cache
+C:\Users\basko\OneDrive\Masaüstü\deneme\gitdenemee\gitdeneme\obj\Debug\net8.0\ref\gitdeneme.dll

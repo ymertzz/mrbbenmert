@@ -1,0 +1,140 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\basko\\OneDrive\\Masa\u00FCst\u00FC\\deneme\\gitdenemee\\gitdeneme\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{71EA0AB8-8213-46D6-9F0B-9F344C5C2F55}|gitdeneme.csproj|c:\\users\\basko\\onedrive\\masa\u00FCst\u00FC\\deneme\\gitdenemee\\gitdeneme\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71EA0AB8-8213-46D6-9F0B-9F344C5C2F55}|gitdeneme.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71EA0AB8-8213-46D6-9F0B-9F344C5C2F55}|gitdeneme.csproj|c:\\users\\basko\\onedrive\\masa\u00FCst\u00FC\\deneme\\gitdenemee\\gitdeneme\\designpatterns\\strategypattern\\fiyat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71EA0AB8-8213-46D6-9F0B-9F344C5C2F55}|gitdeneme.csproj|solutionrelative:designpatterns\\strategypattern\\fiyat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71EA0AB8-8213-46D6-9F0B-9F344C5C2F55}|gitdeneme.csproj|c:\\users\\basko\\onedrive\\masa\u00FCst\u00FC\\deneme\\gitdenemee\\gitdeneme\\designpatterns\\strategypattern\\iindirim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71EA0AB8-8213-46D6-9F0B-9F344C5C2F55}|gitdeneme.csproj|solutionrelative:designpatterns\\strategypattern\\iindirim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71EA0AB8-8213-46D6-9F0B-9F344C5C2F55}|gitdeneme.csproj|c:\\users\\basko\\onedrive\\masa\u00FCst\u00FC\\deneme\\gitdenemee\\gitdeneme\\designpatterns\\factorypattern\\pizzafactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71EA0AB8-8213-46D6-9F0B-9F344C5C2F55}|gitdeneme.csproj|solutionrelative:designpatterns\\factorypattern\\pizzafactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71EA0AB8-8213-46D6-9F0B-9F344C5C2F55}|gitdeneme.csproj|c:\\users\\basko\\onedrive\\masa\u00FCst\u00FC\\deneme\\gitdenemee\\gitdeneme\\designpatterns\\factorypattern\\ipizza.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71EA0AB8-8213-46D6-9F0B-9F344C5C2F55}|gitdeneme.csproj|solutionrelative:designpatterns\\factorypattern\\ipizza.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71EA0AB8-8213-46D6-9F0B-9F344C5C2F55}|gitdeneme.csproj|c:\\users\\basko\\onedrive\\masa\u00FCst\u00FC\\deneme\\gitdenemee\\gitdeneme\\designpatterns\\singletonpattern\\logger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71EA0AB8-8213-46D6-9F0B-9F344C5C2F55}|gitdeneme.csproj|solutionrelative:designpatterns\\singletonpattern\\logger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71EA0AB8-8213-46D6-9F0B-9F344C5C2F55}|gitdeneme.csproj|c:\\users\\basko\\onedrive\\masa\u00FCst\u00FC\\deneme\\gitdenemee\\gitdeneme\\gitdeneme.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{71EA0AB8-8213-46D6-9F0B-9F344C5C2F55}|gitdeneme.csproj|solutionrelative:gitdeneme.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\basko\\OneDrive\\Masa\u00FCst\u00FC\\deneme\\gitdenemee\\gitdeneme\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\basko\\OneDrive\\Masa\u00FCst\u00FC\\deneme\\gitdenemee\\gitdeneme\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T15:51:02.459Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IPizza.cs",
+              "DocumentMoniker": "C:\\Users\\basko\\OneDrive\\Masa\u00FCst\u00FC\\deneme\\gitdenemee\\gitdeneme\\DesignPatterns\\FactoryPattern\\IPizza.cs",
+              "RelativeDocumentMoniker": "DesignPatterns\\FactoryPattern\\IPizza.cs",
+              "ToolTip": "C:\\Users\\basko\\OneDrive\\Masa\u00FCst\u00FC\\deneme\\gitdenemee\\gitdeneme\\DesignPatterns\\FactoryPattern\\IPizza.cs",
+              "RelativeToolTip": "DesignPatterns\\FactoryPattern\\IPizza.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACAAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T18:32:53.51Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PizzaFactory.cs",
+              "DocumentMoniker": "C:\\Users\\basko\\OneDrive\\Masa\u00FCst\u00FC\\deneme\\gitdenemee\\gitdeneme\\DesignPatterns\\FactoryPattern\\PizzaFactory.cs",
+              "RelativeDocumentMoniker": "DesignPatterns\\FactoryPattern\\PizzaFactory.cs",
+              "ToolTip": "C:\\Users\\basko\\OneDrive\\Masa\u00FCst\u00FC\\deneme\\gitdenemee\\gitdeneme\\DesignPatterns\\FactoryPattern\\PizzaFactory.cs",
+              "RelativeToolTip": "DesignPatterns\\FactoryPattern\\PizzaFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T18:32:47.129Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Logger.cs",
+              "DocumentMoniker": "C:\\Users\\basko\\OneDrive\\Masa\u00FCst\u00FC\\deneme\\gitdenemee\\gitdeneme\\DesignPatterns\\SingletonPattern\\Logger.cs",
+              "RelativeDocumentMoniker": "DesignPatterns\\SingletonPattern\\Logger.cs",
+              "ToolTip": "C:\\Users\\basko\\OneDrive\\Masa\u00FCst\u00FC\\deneme\\gitdenemee\\gitdeneme\\DesignPatterns\\SingletonPattern\\Logger.cs",
+              "RelativeToolTip": "DesignPatterns\\SingletonPattern\\Logger.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T18:32:38.464Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IIndirim.cs",
+              "DocumentMoniker": "C:\\Users\\basko\\OneDrive\\Masa\u00FCst\u00FC\\deneme\\gitdenemee\\gitdeneme\\DesignPatterns\\StrategyPattern\\IIndirim.cs",
+              "RelativeDocumentMoniker": "DesignPatterns\\StrategyPattern\\IIndirim.cs",
+              "ToolTip": "C:\\Users\\basko\\OneDrive\\Masa\u00FCst\u00FC\\deneme\\gitdenemee\\gitdeneme\\DesignPatterns\\StrategyPattern\\IIndirim.cs",
+              "RelativeToolTip": "DesignPatterns\\StrategyPattern\\IIndirim.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T18:23:33.47Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Fiyat.cs",
+              "DocumentMoniker": "C:\\Users\\basko\\OneDrive\\Masa\u00FCst\u00FC\\deneme\\gitdenemee\\gitdeneme\\DesignPatterns\\StrategyPattern\\Fiyat.cs",
+              "RelativeDocumentMoniker": "DesignPatterns\\StrategyPattern\\Fiyat.cs",
+              "ToolTip": "C:\\Users\\basko\\OneDrive\\Masa\u00FCst\u00FC\\deneme\\gitdenemee\\gitdeneme\\DesignPatterns\\StrategyPattern\\Fiyat.cs",
+              "RelativeToolTip": "DesignPatterns\\StrategyPattern\\Fiyat.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T18:23:21.486Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "gitdeneme",
+              "DocumentMoniker": "C:\\Users\\basko\\OneDrive\\Masa\u00FCst\u00FC\\deneme\\gitdenemee\\gitdeneme\\gitdeneme.csproj",
+              "RelativeDocumentMoniker": "gitdeneme.csproj",
+              "ToolTip": "C:\\Users\\basko\\OneDrive\\Masa\u00FCst\u00FC\\deneme\\gitdenemee\\gitdeneme\\gitdeneme.csproj",
+              "RelativeToolTip": "gitdeneme.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-07T18:22:49.294Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
